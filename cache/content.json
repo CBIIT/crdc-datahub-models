@@ -463,7 +463,6 @@
     ]
   },
   "CTDC": {
-    "isHidden": true,
     "order": 3,
     "display-name": "CTDC",
     "model-files": [
