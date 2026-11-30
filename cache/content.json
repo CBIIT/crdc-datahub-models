@@ -465,6 +465,7 @@
   "CTDC": {
     "order": 3,
     "display-name": "CTDC",
+    "isHidden": true,
     "model-files": [
       "ctdc_model_file.yaml",
       "ctdc_model_properties_file.yaml"
