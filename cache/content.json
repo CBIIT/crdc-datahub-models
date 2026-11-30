@@ -233,7 +233,6 @@
   "ICDC": {
     "order": 4,
     "display-name": "ICDC",
-    "isHidden": true,
     "model-files": [
       "icdc-model.yml",
       "icdc-model-props.yml"
