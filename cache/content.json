@@ -1,6 +1,7 @@
 {
   "CDS": {
     "order": 1,
+    "isHidden": true,
     "display-name": "GC",
     "model-files": [
       "cds-model.yml",
