@@ -1217,7 +1217,7 @@
     ],
     "readme-file": "",
     "release-notes": "",
-    "loading-file": "",
+    "loading-file": "sdm-example-files.zip",
     "model-navigator-config": {
       "pageTitle": "SDM Data Model",
       "pdfConfig": {
