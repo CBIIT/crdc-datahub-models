@@ -1158,6 +1158,7 @@
   "SDM": {
     "order": 6,
     "display-name": "SDM",
+    "isHidden": true,
     "model-files": [
       "crdc-submission-model.yml",
       "crdc-submission-model-properties.yml"
