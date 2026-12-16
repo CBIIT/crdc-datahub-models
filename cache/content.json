@@ -1419,8 +1419,9 @@
         "study_description": "StudyDescription"
       }
     },
-    "current-version": "0.0.2",
+    "current-version": "0.0.5",
     "versions": [
+      "0.0.5",
       "0.0.2"
     ]
   },
