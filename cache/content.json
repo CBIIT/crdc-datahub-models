@@ -2,6 +2,10 @@
   "CDS": {
     "order": 1,
     "display-name": "GC",
+    "allowed-data-types": [
+      "Metadata Only",
+      "Metadata and Data Files"
+    ],
     "model-files": [
       "cds-model.yml",
       "cds-model-props.yml"
@@ -231,6 +235,10 @@
   "ICDC": {
     "order": 4,
     "display-name": "ICDC",
+    "allowed-data-types": [
+      "Metadata Only",
+      "Metadata and Data Files"
+    ],
     "model-files": [
       "icdc-model.yml",
       "icdc-model-props.yml"
@@ -463,6 +471,10 @@
   "CTDC": {
     "order": 3,
     "display-name": "CTDC",
+    "allowed-data-types": [
+      "Metadata Only",
+      "Metadata and Data Files"
+    ],
     "model-files": [
       "ctdc_model_file.yaml",
       "ctdc_model_properties_file.yaml"
@@ -740,6 +752,10 @@
   "CCDI": {
     "order": 2,
     "display-name": "CCDI",
+    "allowed-data-types": [
+      "Metadata Only",
+      "Metadata and Data Files"
+    ],
     "isHidden": true,
     "model-files": [
       "ccdi-model.yml",
@@ -984,6 +1000,10 @@
   "PSDC": {
     "order": 5,
     "display-name": "PSDC",
+    "allowed-data-types": [
+      "Metadata Only",
+      "Metadata and Data Files"
+    ],
     "model-files": [
       "popsci-model.yml",
       "popsci-model-props.yml"
@@ -1208,6 +1228,10 @@
   "SDM": {
     "order": 6,
     "display-name": "SDM",
+    "allowed-data-types": [
+      "Metadata Only",
+      "Metadata and Data Files"
+    ],
     "model-files": [
       "crdc-submission-model.yml",
       "crdc-submission-model-properties.yml"
@@ -1432,6 +1456,10 @@
   "Test MDF": {
     "order": 98,
     "display-name": "Test MDF",
+    "allowed-data-types": [
+      "Metadata Only",
+      "Metadata and Data Files"
+    ],
     "isHidden": true,
     "model-files": [
       "crdc_datahub_mdf.yml"
@@ -1603,6 +1631,10 @@
   "Hidden Model": {
     "order": 99,
     "display-name": "Hidden Model",
+    "allowed-data-types": [
+      "Metadata Only",
+      "Metadata and Data Files"
+    ],
     "isHidden": true,
     "model-files": [
       "hidden_model_mdf.yml"
