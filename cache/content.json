@@ -475,6 +475,7 @@
       "Metadata Only",
       "Metadata and Data Files"
     ],
+    "isHidden":true,
     "model-files": [
       "ctdc_model_file.yaml",
       "ctdc_model_properties_file.yaml"
