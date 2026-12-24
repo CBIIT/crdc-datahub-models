@@ -1460,7 +1460,7 @@
       "Metadata Only",
       "Metadata and Data Files"
     ],
-    "isHidden": true,
+    "isHidden": false,
     "model-files": [
       "crdc_datahub_mdf.yml"
     ],
