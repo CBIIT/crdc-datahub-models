@@ -22,3 +22,7 @@
 	path = sdm-model
 	url = https://github.com/CBIIT/crdc-submission-model
 	branch = main
+[submodule "idc-model"]
+	path = idc-model
+	url = https://github.com/CBIIT/nci-imaging-submission-model
+	branch = develop
