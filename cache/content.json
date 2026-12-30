@@ -759,7 +759,7 @@
       "Metadata Only",
       "Metadata and Data Files"
     ],
-    "isHidden": true,
+    "isHidden": false,
     "model-files": [
       "ccdi-model.yml",
       "ccdi-model-props.yml"
